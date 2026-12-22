@@ -1,3 +1,6 @@
+# MAESTRO Tolerance 2.4
+
+[![SPUSTIT KALKULÁTOR](https://img.shields.io/badge/SPUSTIT-KALKULÁTOR-gold?style=for-the-badge)](https://dosmaestros02-spec.github.io/MAESTRO-Tolerance/MAESTRO-tolerance-2.4%20%281%29.html)
 DOS MAESTROS – Tolerance
 
 ▶ SPUSTIT KALKULÁTOR
